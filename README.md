@@ -1,4 +1,4 @@
-# Warwake RTS support site
+# WARFELM RTS support site
 
 Static player support and privacy pages. Publish the main branch root using GitHub Pages.
 
